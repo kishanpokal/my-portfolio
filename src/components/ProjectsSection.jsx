@@ -7,7 +7,7 @@ import {
   ExternalLink,
   Sparkles,
   Smartphone,
-  Gamepad2,
+  Globe,
   BookOpen,
   ChevronDown,
   ChevronUp,
@@ -52,7 +52,7 @@ export const ProjectsSection = ({ onModalStateChange }) => {
             Featured <span className="font-serif italic font-normal text-gradient text-4xl sm:text-6xl">Projects</span>.
           </h2>
           <p className="mt-2 text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Here are my 3 main projects: a personal finance app on the Google Play Store, a 3D horror game, and a student attendance mobile tool.
+            Here are my 3 main projects: a personal finance app on the Google Play Store, an AI-powered hospital management platform, and a student attendance mobile tool.
           </p>
         </motion.div>
 
@@ -61,7 +61,7 @@ export const ProjectsSection = ({ onModalStateChange }) => {
           <AnimatePresence>
             {flagshipProjects.map((project, index) => {
               const isPlayStore = project.status?.toLowerCase().includes("google play");
-              const isGame = project.category?.toLowerCase().includes("game");
+              const isWebPlatform = project.category?.toLowerCase().includes("web");
 
               return (
                 <motion.div
@@ -90,7 +90,7 @@ export const ProjectsSection = ({ onModalStateChange }) => {
                     {/* Category & Status */}
                     <div className="flex items-center justify-between gap-3 mb-3">
                       <span className="text-xs font-semibold text-sky-600 dark:text-sky-400 flex items-center gap-1.5 uppercase tracking-wider">
-                        {isGame ? <Gamepad2 className="w-3.5 h-3.5" /> : <Smartphone className="w-3.5 h-3.5" />}
+                        {isWebPlatform ? <Globe className="w-3.5 h-3.5" /> : <Smartphone className="w-3.5 h-3.5" />}
                         {project.category}
                       </span>
 

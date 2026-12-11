@@ -78,7 +78,7 @@ export const CommandPalette = ({ isOpen, onClose, onToggleTheme, isDark }) => {
 
   const navigationItems = [
     { name: "Overview / Hero", href: "#hero", icon: Sparkles, desc: "Go to top intro & identity" },
-    { name: "Featured Projects", href: "#projects", icon: FolderGit2, desc: "TrackEasy, Maunam & AttendMate" },
+    { name: "Featured Projects", href: "#projects", icon: FolderGit2, desc: "TrackEasy, Hospital Management & AttendMate" },
     { name: "Development Process", href: "#approach", icon: Layers, desc: "How I write code & build apps" },
     { name: "Technical Skills", href: "#skills", icon: Cpu, desc: "Languages, frameworks & tools" },
     { name: "About Me", href: "#about", icon: User, desc: "Bio, education & live IST clock" },

@@ -8,7 +8,7 @@ import {
   Smartphone,
   Cpu,
   Layers,
-  Gamepad2,
+  Globe,
   CheckCircle,
   Award,
   Globe2,
@@ -64,7 +64,7 @@ export const AboutSection = () => {
             Who I Am &amp; <span className="font-serif italic font-normal text-gradient text-4xl sm:text-6xl">What I Do</span>.
           </h2>
           <p className="mt-2 text-base sm:text-lg text-muted-foreground leading-relaxed">
-            I'm a computer science graduate who loves building practical apps and exploring game mechanics.
+            I'm a computer science graduate who loves building practical apps and full-stack intelligent systems.
           </p>
         </motion.div>
 
@@ -101,12 +101,12 @@ export const AboutSection = () => {
               </p>
 
               <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base font-normal">
-                I've shipped a live personal finance app called <span className="text-slate-900 dark:text-white font-semibold">TrackEasy</span> directly to the Google Play Store, work with relational databases like <span className="text-slate-900 dark:text-white font-semibold">PostgreSQL</span>, containerize apps with <span className="text-slate-900 dark:text-white font-semibold">Docker</span>, and created an interactive 3D horror game in <span className="text-slate-900 dark:text-white font-semibold">Unity</span>.
+                I've shipped a live personal finance app called <span className="text-slate-900 dark:text-white font-semibold">TrackEasy</span> directly to the Google Play Store, work with relational databases like <span className="text-slate-900 dark:text-white font-semibold">PostgreSQL &amp; MariaDB</span>, containerize apps with <span className="text-slate-900 dark:text-white font-semibold">Docker</span>, and build full-stack AI platforms like the <span className="text-slate-900 dark:text-white font-semibold">Hospital Management System</span>.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 pt-6 mt-4 border-t border-slate-200 dark:border-white/10">
-              {["Android Native", "Kotlin", "Jetpack Compose", "PostgreSQL", "Docker", "Python AI", "Unity 3D"].map((tag) => (
+              {["Android Native", "Kotlin", "Jetpack Compose", "PostgreSQL", "Docker", "Python AI", "PHP & MariaDB"].map((tag) => (
                 <span
                   key={tag}
                   className="px-2.5 py-1 rounded-md text-xs font-mono border bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10"
@@ -242,11 +242,11 @@ export const AboutSection = () => {
 
               <div className="p-4 rounded-2xl dark:bg-[#0A0D14]/80 bg-slate-50 border border-slate-200 dark:border-white/5 hover:border-sky-500/30 transition-colors">
                 <div className="p-2 w-fit rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 mb-3">
-                  <Gamepad2 className="w-4 h-4" />
+                  <Globe className="w-4 h-4" />
                 </div>
-                <h4 className="text-sm font-bold text-foreground">3D Games &amp; AI</h4>
+                <h4 className="text-sm font-bold text-foreground">Full-Stack &amp; Clinical AI</h4>
                 <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
-                  Unity 3D gameplay, C# scripting, microphone audio mechanics, and fast on-device machine learning in Python.
+                  End-to-end web platforms using PHP, MariaDB, Tailwind CSS, biometric face recognition, and local AI assistants.
                 </p>
               </div>
             </div>

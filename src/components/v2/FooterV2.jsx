@@ -72,10 +72,12 @@ export const FooterV2 = () => {
               </li>
               <li>
                 <a
-                  href="#projects"
+                  href="https://github.com/PoojanPatel7/hospital_management_system_Project"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="label-mono flex items-center justify-between text-xs text-[#8a8a85] transition-colors hover:text-white"
                 >
-                  <span>Maunam</span>
+                  <span>Hospital Management</span>
                   <span className="text-[10px]">↗</span>
                 </a>
               </li>

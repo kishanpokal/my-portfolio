@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import {
   Cpu,
   Smartphone,
-  Gamepad2,
+  Globe,
   Sparkles,
   CheckCircle2,
 } from "lucide-react";
@@ -79,36 +79,36 @@ const approaches = [
     ],
   },
   {
-    id: "game",
-    title: "3D Game Systems (Maunam)",
-    badge: "Game Development",
-    icon: Gamepad2,
+    id: "systems",
+    title: "Full-Stack & AI Systems (HMS)",
+    badge: "Healthcare Platform",
+    icon: Globe,
     color: "from-cyan-500 to-sky-600",
     textColor: "text-sky-600 dark:text-sky-400",
     bgColor: "bg-sky-500/10",
     borderColor: "border-sky-500/30",
     description:
-      "How I created the gameplay mechanics for 'Maunam', where real-life microphone sound directly influences in-game enemy monsters.",
+      "How I architect paperless clinical systems with PHP & MariaDB, touchless biometric attendance, and local AI assistants.",
     steps: [
       {
-        title: "1. Real-Time Mic Sound Sampling",
-        desc: "Reading the player's microphone in real time to measure noise levels and voice spikes.",
-        tag: "Mic Detection",
+        title: "1. Relational Clinical Schema",
+        desc: "Designing 25+ normalized MariaDB tables with LONGBLOB binary medical record storage and auto-migrations.",
+        tag: "MariaDB & SQL",
       },
       {
-        title: "2. Monster Alert States",
-        desc: "Monster AI switches between Patrol, Suspicious, and Attack depending on how much noise the player makes.",
-        tag: "Enemy AI",
+        title: "2. REST APIs & Role Security",
+        desc: "Building 25+ RESTful JSON endpoints in PHP 8.2+ protected by 11+ granular staff permission controls.",
+        tag: "PHP 8.2+ & RBAC",
       },
       {
-        title: "3. 3D Spatial Audio & Lighting",
-        desc: "Dark atmospheric fog and realistic 3D sound effects created in Unity Engine.",
-        tag: "Unity 3D Audio",
+        title: "3. Biometric & QR Workflows",
+        desc: "Implementing touchless face-api.js attendance kiosks with anti-spoofing and Lifetime Patient QR passes.",
+        tag: "face-api.js & jsQR",
       },
       {
-        title: "4. Mobile Performance Optimization",
-        desc: "Optimizing 3D models and textures so the game runs smoothly without draining the phone battery.",
-        tag: "Mobile 60fps",
+        title: "4. Local Clinical AI Guard",
+        desc: "Serving fine-tuned Ollama LLMs on local CUDA hardware protected by a 4-layer SQL security guard.",
+        tag: "BHOOMA AI & Ollama",
       },
     ],
   },
@@ -132,7 +132,7 @@ export const MyApproach = () => {
             How I <span className="font-serif italic font-normal text-gradient text-4xl sm:text-6xl">Build</span> Software.
           </h2>
           <p className="mt-2 text-base sm:text-lg text-muted-foreground leading-relaxed">
-            A clear look at how I design and code Android apps, machine learning pipelines, and 3D games.
+            A clear look at how I design and code Android apps, machine learning pipelines, and full-stack clinical systems.
           </p>
         </div>
 

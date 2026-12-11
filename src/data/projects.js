@@ -23,24 +23,24 @@ export const flagshipProjects = [
     ]
   },
   {
-    id: "maunam",
-    title: "Maunam: The Silent God",
-    category: "3D Mobile Horror Game",
-    badge: "In Development",
-    status: "In Development",
+    id: "hospital-management-system",
+    title: "Hospital Management System",
+    category: "Full-Stack Web & AI",
+    badge: "Open Source v3.0",
+    status: "Open Source • v3.0",
     description:
-      "A 3D mobile horror game developed in Unity and C#. It uses your phone's microphone to detect real-life noise—if you make a sound in real life, the in-game monster hears you and hunts you down.",
-    image: "/projects/maunam.svg",
-    tags: ["Unity 3D", "C#", "Game AI", "Mic Acoustics"],
+      "An AI-powered, paperless, on-premises Hospital Management System built with PHP 8.2+, MariaDB, Tailwind CSS, and JavaScript. Features a 4-stage patient queue, bed & ward management, touchless face-api.js attendance, QR passes, and BHOOMA AI via Ollama.",
+    image: "/projects/hospital-management-system.svg",
+    tags: ["PHP", "MariaDB", "JavaScript", "Tailwind CSS", "Ollama AI"],
     demoUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/PoojanPatel7/hospital_management_system_Project",
     featured: true,
     highlights: [
-      "First-person 3D mobile horror experience built in Unity",
-      "Real-time microphone noise detection makes player silence critical",
-      "Smart monster AI with patrol, alert, and hunting behaviors",
-      "3D spatial sound and dark atmospheric lighting",
-      "Optimized for smooth performance on mobile phones"
+      "End-to-end clinical workflows: 3-step booking, 4-stage Kanban queue, beds & billing",
+      "Touchless face-api.js biometric staff attendance kiosk with anti-spoofing parallax",
+      "BHOOMA AI local clinical assistant powered by Ollama & CUDA with 4-layer SQL guard",
+      "100% on-premises data sovereignty with MariaDB LONGBLOB clinical storage & 25+ REST APIs",
+      "Lifetime Patient QR Health Pass and 11+ granular role-based staff permissions"
     ]
   },
   {

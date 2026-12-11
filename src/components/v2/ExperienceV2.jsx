@@ -29,16 +29,16 @@ export const ExperienceV2 = () => {
       ],
     },
     {
-      type: "Game Engineering & Interactive",
-      period: "2024 — Present",
-      role: "Solo Game Developer & AI Programmer",
-      organization: "Maunam: The Silent God",
+      type: "Full-Stack & Clinical AI",
+      period: "2025 — Present",
+      role: "Full-Stack & AI Systems Developer",
+      organization: "Hospital Management System (v3.0)",
       summary:
-        "Designing a first-person 3D mobile horror game in Unity and C#. Implemented a specialized audio input system that listens to microphone levels in real time to alter in-game monster behavior and environmental alertness.",
+        "Built an AI-powered, paperless, on-premises Hospital Management System with PHP 8.2+, MariaDB, Tailwind CSS, and JavaScript. Engineered clinical workflows spanning patient queues, bed management, biometric staff attendance, and a locally fine-tuned clinical assistant.",
       highlights: [
-        "Engineered mic-frequency sampling to trigger dynamic chase and search states",
-        "Built behavior tree AI with hierarchical patrol zones and line-of-sight algorithms",
-        "Optimized 3D rendering pipeline for consistent 60 FPS on Android mobile hardware",
+        "Integrated touchless face-api.js biometric staff attendance kiosk with anti-spoofing parallax & Web Speech greetings",
+        "Implemented BHOOMA AI local clinical chatbot via Ollama & CUDA with a 4-layer SQL security guard",
+        "Architected 25+ RESTful JSON APIs, MariaDB LONGBLOB clinical record storage, and Lifetime Patient QR Health Passes",
       ],
     },
   ];

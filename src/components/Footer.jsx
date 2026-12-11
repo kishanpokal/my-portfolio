@@ -53,7 +53,7 @@ export const Footer = () => {
             </div>
 
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
-              Android and software developer building native mobile apps with Kotlin &amp; Compose, machine learning models, and 3D games.
+              Android and software developer building native mobile apps with Kotlin &amp; Compose, full-stack web systems, and machine learning models.
             </p>
 
             <div className="flex items-center gap-2 pt-2">

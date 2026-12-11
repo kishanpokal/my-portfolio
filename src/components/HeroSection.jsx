@@ -152,13 +152,13 @@ const DeveloperCard = ({ activeLens }) => {
           {activeLens === "creator" && (
             <>
               <span className="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-700 dark:text-sky-400 border border-sky-500/30">
-                Maunam: Horror Game
+                Hospital Management v3.0
               </span>
               <span className="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-white/10">
-                Unity Engine
+                PHP &amp; MariaDB
               </span>
               <span className="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-white/10">
-                Mic Sound Detection
+                BHOOMA AI (Ollama)
               </span>
             </>
           )}
@@ -201,8 +201,8 @@ export const HeroSection = () => {
       sub: "Computer Science graduate (2025) with a live production app published on the Google Play Store. Ready to contribute immediately to engineering teams.",
     },
     creator: {
-      heading: "Creating 3D mobile games with sound mechanics.",
-      sub: "Developer of 'Maunam: The Silent God' — a 3D horror game in Unity where making noise into your phone microphone alerts in-game monsters.",
+      heading: "Building full-stack clinical & AI platforms.",
+      sub: "Contributor to 'Hospital Management System v3.0' — an AI-powered, paperless healthcare platform with biometric face attendance and a local clinical LLM.",
     },
   };
 
@@ -245,7 +245,7 @@ export const HeroSection = () => {
               {[
                 { id: "engineer", label: "⚡ Developer" },
                 { id: "recruiter", label: "👔 Recruiter" },
-                { id: "creator", label: "🎮 Game Creator" },
+                { id: "creator", label: "🛠️ Full-Stack & AI" },
               ].map((lens) => (
                 <button
                   key={lens.id}
@@ -301,11 +301,11 @@ export const HeroSection = () => {
                   )}
                   {activeLens === "creator" && (
                     <>
-                      Creating 3D{" "}
+                      Building Full-Stack{" "}
                       <span className="font-serif italic font-normal text-gradient text-4xl sm:text-6xl md:text-7xl">
-                        Mobile Horror Games
+                        Clinical &amp; AI
                       </span>{" "}
-                      in Unity.
+                      Platforms.
                     </>
                   )}
                 </h1>

@@ -6,7 +6,7 @@ export const StackV2 = ({ activeTechFilter = null, onSelectTechFilter = () => {}
   const stackCategories = [
     {
       category: "Languages",
-      items: "Kotlin / Python / Java / JavaScript / TypeScript / C# / SQL",
+      items: "Kotlin / Python / PHP / Java / JavaScript / TypeScript / SQL",
     },
     {
       category: "Mobile & Android",
@@ -14,15 +14,15 @@ export const StackV2 = ({ activeTechFilter = null, onSelectTechFilter = () => {}
     },
     {
       category: "Machine Learning & AI",
-      items: "PyTorch / TensorFlow / Scikit-Learn / OpenCV / Pandas / NumPy / Feature Engineering",
+      items: "PyTorch / TensorFlow / Scikit-Learn / Ollama AI / OpenCV / Pandas / NumPy / Feature Engineering",
     },
     {
       category: "Backend & Storage",
-      items: "FastAPI / Node.js / Express / Firebase / PostgreSQL / SQLite / REST APIs",
+      items: "FastAPI / Node.js / Express / Firebase / MariaDB / MySQL / PostgreSQL / SQLite / REST APIs",
     },
     {
-      category: "Interactive & 3D",
-      items: "Unity 3D / C# Scripting / Game AI / Real-Time Mic Audio / Mobile Shaders",
+      category: "Web & Interactive",
+      items: "React / Tailwind CSS / HTML5 / GSAP / Chart.js / face-api.js",
     },
     {
       category: "Tools & DevOps",
@@ -43,12 +43,12 @@ export const StackV2 = ({ activeTechFilter = null, onSelectTechFilter = () => {}
     "sqlite",
     "android studio",
     "gradle",
-    "unity 3d",
-    "c#",
-    "c# scripting",
-    "game ai",
-    "real-time mic audio",
-    "mobile shaders",
+    "php",
+    "mariadb",
+    "mysql",
+    "ollama ai",
+    "face-api.js",
+    "html5",
     "python",
     "pytorch",
     "fastapi",

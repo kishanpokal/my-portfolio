@@ -7,7 +7,7 @@ import {
   CheckCircle2,
   Layers,
   Smartphone,
-  Gamepad2,
+  Globe,
   Sparkles,
 } from "lucide-react";
 import { TECH_ICONS } from "@/data/techIcons";
@@ -42,7 +42,7 @@ export const ProjectModal = ({ project, isOpen, onClose }) => {
   if (!project) return null;
 
   const isPlayStore = project.status?.toLowerCase().includes("google play");
-  const isGame = project.category?.toLowerCase().includes("game");
+  const isWebPlatform = project.category?.toLowerCase().includes("web");
 
   return (
     <AnimatePresence>
@@ -82,7 +82,7 @@ export const ProjectModal = ({ project, isOpen, onClose }) => {
               {/* Status Badge */}
               <div className="absolute top-3 left-3 z-20 flex items-center gap-1.5 sm:gap-2">
                 <span className="px-2.5 py-1 rounded-full text-[10px] sm:text-xs font-semibold dark:bg-[#111622]/90 bg-white/90 backdrop-blur-md border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 flex items-center gap-1.5 shadow-sm">
-                  {isGame ? <Gamepad2 className="w-3 h-3 text-sky-500" /> : <Smartphone className="w-3 h-3 text-sky-500" />}
+                  {isWebPlatform ? <Globe className="w-3 h-3 text-sky-500" /> : <Smartphone className="w-3 h-3 text-sky-500" />}
                   {project.category}
                 </span>
                 {project.status && (

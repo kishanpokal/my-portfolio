@@ -43,20 +43,44 @@ export const ProjectsV2 = ({ activeTechFilter = null, onSelectTechFilter = () =>
     },
     {
       num: "02",
-      title: "Maunam: The Silent God",
-      category: "3D Mobile Game / Game AI",
-      status: "In Active Development",
+      title: "Hospital Management System",
+      category: "Full-Stack Web / Healthcare AI",
+      status: "Open Source • v3.0",
       statusColor: "text-[#ff5a1f]",
-      image: "/projects/maunam.svg",
+      image: "/projects/hospital-management-system.svg",
       description:
-        "A 3D mobile horror game developed in Unity and C#. Utilizes real-time microphone acoustics detection to make physical silence essential—any sound detected from the player's microphone alerts the patrol AI.",
+        "An AI-powered, paperless, on-premises Hospital Management System built with PHP 8.2+, MariaDB, Tailwind CSS, and JavaScript. Features a 4-stage patient queue, bed & ward management, touchless face-api.js biometric attendance, QR passes, and BHOOMA AI via Ollama.",
       highlights: [
-        "First-person mobile atmospheric horror experience in Unity 3D",
-        "Real-time mic noise analysis engine detecting player volume levels",
-        "Behavior-tree monster AI with patrolling, investigative, and hunting states",
-        "Custom mobile shaders & optimized occlusion culling for smooth framerates",
+        "Full clinical workflow: 3-step booking, 4-stage Kanban queue, consultations, beds & billing",
+        "Touchless face-api.js biometric staff attendance kiosk with anti-spoofing & Web Speech greetings",
+        "BHOOMA AI local clinical assistant powered by Ollama & CUDA with 4-layer SQL security guard",
+        "100% on-premises data sovereignty with MariaDB LONGBLOB clinical storage & 25+ REST APIs",
       ],
-      tags: ["Unity 3D", "C#", "C# Scripting", "Game AI", "Real-Time Mic Audio", "Mobile Shaders"],
+      tags: [
+        "PHP",
+        "MariaDB",
+        "MySQL",
+        "JavaScript",
+        "Tailwind CSS",
+        "Python",
+        "REST APIs",
+        "Ollama AI",
+        "face-api.js",
+        "HTML5",
+      ],
+      specs: {
+        architecture:
+          "Modular PHP 8.2+ & 25+ RESTful JSON APIs with Tailwind CSS, GSAP & 11+ granular role-based permissions.",
+        storage:
+          "On-premises MariaDB 10.4+ / MySQL schema (25+ tables) with LONGBLOB binary medical record storage.",
+        performance:
+          "Sub-500ms face-api.js biometric kiosk & local Ollama BHOOMA AI inference on NVIDIA RTX 4060.",
+      },
+      primaryLink: {
+        label: "GitHub Repository",
+        url: "https://github.com/PoojanPatel7/hospital_management_system_Project",
+        icon: Github,
+      },
     },
     {
       num: "03",
@@ -130,6 +154,8 @@ export const ProjectsV2 = ({ activeTechFilter = null, onSelectTechFilter = () =>
     numpy: "Vectorized mathematics, linear algebra matrix computations, and scientific computing.",
     "node.js": "Event-driven asynchronous JavaScript runtime for backend server services and developer tooling.",
     express: "Minimalist server routing, middleware pipelines, and RESTful service orchestration.",
+    gsap: "High-precision timeline animations, scroll triggers, and fluid motion transitions for interactive web interfaces.",
+    "chart.js": "Responsive canvas-based data visualizations and real-time clinical and operational analytics dashboards.",
   };
 
   // Helper matching functions for live cross-filtering

@@ -84,7 +84,8 @@ export const ProjectModalV2 = ({ project, onClose }) => {
                 <span className="label-mono text-[10px] text-white">Architecture</span>
               </div>
               <p className="mt-2 text-xs text-[#c4c4be]">
-                Clean MVVM with Unidirectional Data Flow (UDF), Kotlin Coroutines &amp; StateFlow.
+                {project.specs?.architecture ||
+                  "Clean MVVM with Unidirectional Data Flow (UDF), Kotlin Coroutines & StateFlow."}
               </p>
             </div>
 
@@ -94,7 +95,8 @@ export const ProjectModalV2 = ({ project, onClose }) => {
                 <span className="label-mono text-[10px] text-white">Storage &amp; Sync</span>
               </div>
               <p className="mt-2 text-xs text-[#c4c4be]">
-                Offline-first Room SQLite with atomic migrations and background Firebase syncing.
+                {project.specs?.storage ||
+                  "Offline-first Room SQLite with atomic migrations and background Firebase syncing."}
               </p>
             </div>
 
@@ -104,7 +106,8 @@ export const ProjectModalV2 = ({ project, onClose }) => {
                 <span className="label-mono text-[10px] text-white">Performance</span>
               </div>
               <p className="mt-2 text-xs text-[#c4c4be]">
-                Zero crash rate in production, sub-50ms cold startup, minimal memory footprint.
+                {project.specs?.performance ||
+                  "Zero crash rate in production, sub-50ms cold startup, minimal memory footprint."}
               </p>
             </div>
           </div>

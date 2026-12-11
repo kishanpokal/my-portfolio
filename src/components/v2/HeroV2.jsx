@@ -141,7 +141,7 @@ export const HeroV2 = () => {
         {/* Right Column: Bio & Action Buttons */}
         <div className="md:col-span-7 space-y-5 sm:space-y-6">
           <p className="text-sm sm:text-base md:text-lg leading-relaxed text-[#1a1a18] dark:text-foreground/90 font-normal">
-            I&#x27;m a software developer focused on building high-performance native Android applications with <span className="text-[#111111] dark:text-white font-semibold">Kotlin &amp; Jetpack Compose</span>, production machine learning workflows, and interactive experiences. Creator of <span className="text-[#ff5a1f] font-semibold">TrackEasy</span> (published on Google Play) and <span className="text-[#ff5a1f] font-semibold">Maunam</span>.
+            I&#x27;m a software developer focused on building high-performance native Android applications with <span className="text-[#111111] dark:text-white font-semibold">Kotlin &amp; Jetpack Compose</span>, full-stack web platforms, and production machine learning workflows. Creator of <span className="text-[#ff5a1f] font-semibold">TrackEasy</span> (published on Google Play) and contributor to <span className="text-[#ff5a1f] font-semibold">Hospital Management System</span>.
           </p>
 
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 pt-2">
